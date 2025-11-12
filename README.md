@@ -1,6 +1,15 @@
 <h1>Script call python terbaru</h1>
 <p>Script ini adalah Script prank call di python yang di pelopori oleh bang vindra ganzz:v</p> 
 <h4>script ini sudah interaktif dan mudah digunakan </h4>
+
+```bash
+pkg update && pkg upgrade
+pkg install python
+pkg install bash
+git clone https://github.com/Yanz-iyyo/Prank-call.git
+cd Prank-call
+python call.py
+```
 <h3>THANKS TO </h3>
 <h2>Saya sendiri </h2>
 <h5>vindra ganz</h5>
